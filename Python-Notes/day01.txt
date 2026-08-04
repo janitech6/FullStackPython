@@ -1,0 +1,8 @@
+
+#day -1
+
+introduction to python
+what is translator
+what is compiler and interpreter
+advantages of python
+disadvantages of python
